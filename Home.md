@@ -1,9 +1,7 @@
-# Home: Jackson Core
+# Jackson Core root page
 
-## License
+Quick links:
 
-Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
-
-## Documentation
-
-* [[Javadocs]]
+* Licensing: Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt)
+* [[Documentation]]
+* [[Downloads]]
