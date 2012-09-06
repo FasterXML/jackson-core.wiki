@@ -8,8 +8,8 @@
 
 Current stable branch is 2.0:
 
-* Latest release: 2.0.5 (26-May-2012)
-* [[Jar | http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.0.5/jackson-core-2.0.5.jar ]]
+* Latest release: 2.0.6 (05-Sep-2012)
+* [[Jar | http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.0.6/jackson-core-2.0.6.jar ]]
 
 -----
 
