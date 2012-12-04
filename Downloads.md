@@ -14,8 +14,8 @@ Snapshots can be found from Sonatype Maven Snapshot repository:
 
 Current stable branch is 2.1:
 
- * Latest release: 2.1.1 (11-Nov-2012)
- * [[Jar | http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.1.1/jackson-core-2.1.1.jar ]]
+ * Latest release: 2.1.2 (04-Dec-2012)
+ * [[Jar | http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.1.2/jackson-core-2.1.2.jar ]]
 
 ## Previous 2.x releases
 
