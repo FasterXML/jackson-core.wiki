@@ -13,7 +13,7 @@ Snapshots can be found from Sonatype Maven Snapshot repository:
 ## Stable versions
 
 * 2.1:
- * [[2.1.3 | http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.1.3/jackson-core-2.1.3.jar ]] (19-Jan-2013)
+ * [2.1.4](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.1.3/jackson-core-2.1.4.jar ) (19-Jan-2013)
 * 2.0:
  * [[2.0.6 | http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.0.6/jackson-core-2.0.6.jar ]] (05-Sep-2012)
 
