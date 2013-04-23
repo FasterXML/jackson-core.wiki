@@ -12,6 +12,8 @@ Snapshots can be found from Sonatype Maven Snapshot repository:
 
 ## Stable versions
 
+* 2.2:
+ * [2.2.0](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.2.0/jackson-core-2.2.0.jar ) (22-Apr-2013)
 * 2.1:
  * [2.1.4](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.1.4/jackson-core-2.1.4.jar ) (26-Feb-2013)
 * 2.0:
