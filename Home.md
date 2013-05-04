@@ -22,8 +22,8 @@ Older Javadocs:
 ### External Documentation
 
 * [FasterXML Jackson Wiki](http://wiki.fasterxml.com/JacksonHome) has documentation for all Jackson 1.x modules (much of which is still relevant for 2.x as well)
-* [Jackson-docs](../../jackson-docs) is the Jackson 2.x documentation hub
-* [Jackson portal](../../jackson) contains links to all official Jackson components
+* [Jackson-docs](../jackson-docs) is the Jackson 2.x documentation hub
+* [Jackson portal](../jackson) contains links to all official Jackson components
 * [CowTalk Blog](http://cowtowncoder.com/blog/blog.html) is a Blog specialized on Jackson
 * [Jackson Users](http://jackson-users.ning.com) is a Jackson users' discussion forum
 
