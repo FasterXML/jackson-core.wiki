@@ -1,4 +1,4 @@
-NOTE: Deprecated, see [Home] for downloads.
+NOTE: Deprecated, see [Home](Home) for downloads.
 
 
 
