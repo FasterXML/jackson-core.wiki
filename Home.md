@@ -9,7 +9,13 @@ If so, they may want to repackage artifacts to reflect their choice of license t
 
 ## Documentation
 
-Javadocs:
+Streaming API defines sets of simple on/off features:
+
+* [JsonFactory.Feature](JsonFactory-Features)
+* [JsonGenerator.Feature](JsonGenerator-Features)
+* [JsonParser.Feature](JsonParser-Features)
+
+## Javadocs
 
 * [[2.3.x | http://FasterXML.github.com/jackson-core/javadoc/2.3.0/]]
 * [[2.2.x | http://FasterXML.github.com/jackson-core/javadoc/2.2.0/]]
