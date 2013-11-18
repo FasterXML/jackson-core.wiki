@@ -1,4 +1,4 @@
-# Jackson Streaming on/off features: JsonParser.Feature
+# Jackson Streaming: JsonParser.Feature
 
 Jackson Streaming API has a set of on/off features that change the way streaming parsing is done.
 Features can be directly enabled/disabled on `JsonParser` instances, but more commonly default values are changed on `JsonFactory` instances.
@@ -12,7 +12,7 @@ For example:
 
 Settings can be divided in couple of loose categories, as follows.
 
-## Low-level I/O handling features:
+## Low-level I/O handling features
 
 * **AUTO_CLOSE_SOURCE** (default: true)
 
