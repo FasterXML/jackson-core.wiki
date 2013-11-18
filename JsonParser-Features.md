@@ -14,7 +14,7 @@ Settings can be divided in couple of loose categories, as follows.
 
 ## Low-level I/O handling features:
 
-* AUTO_CLOSE_SOURCE (default: true)
+* **AUTO_CLOSE_SOURCE** (default: true)
 
 ## Support for non-standard data format constructs
 
