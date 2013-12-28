@@ -41,8 +41,10 @@ Older Javadocs:
 
 ### Stable versions
 
+* 2.3:
+ * [2.3.1](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.3.1/jackson-core-2.3.1.jar ) (28-Dec-2013)
 * 2.2:
- * [2.2.1](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.2.1/jackson-core-2.2.1.jar ) (03-May-2013)
+ * [2.2.3](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.2.3/jackson-core-2.2.3.jar ) (23-Aug-2013)
 * 2.1:
  * [2.1.5](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.1.5/jackson-core-2.1.5.jar ) (02-May-2013)
 * 2.0:
