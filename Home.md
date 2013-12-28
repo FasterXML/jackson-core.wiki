@@ -1,4 +1,4 @@
-# Jackson Core root page
+# Jackson Core: Streaming
 
 ## Licensing
 
