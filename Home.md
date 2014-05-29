@@ -17,10 +17,11 @@ Streaming API defines sets of simple on/off features:
 
 ## Javadocs
 
-* [[2.3.x | http://FasterXML.github.com/jackson-core/javadoc/2.3.0/]]
-* [[2.2.x | http://FasterXML.github.com/jackson-core/javadoc/2.2.0/]]
-* [[2.1.x | http://FasterXML.github.com/jackson-core/javadoc/2.1.1/]]
-* [[2.0.x | http://FasterXML.github.com/jackson-core/javadoc/2.0.6/]]
+* [[2.4 | http://FasterXML.github.com/jackson-core/javadoc/2.4/]]
+* [[2.3 | http://FasterXML.github.com/jackson-core/javadoc/2.3.0/]]
+* [[2.2 | http://FasterXML.github.com/jackson-core/javadoc/2.2.0/]]
+* [[2.1 | http://FasterXML.github.com/jackson-core/javadoc/2.1.1/]]
+* [[2.0 | http://FasterXML.github.com/jackson-core/javadoc/2.0.6/]]
 
 Older Javadocs:
 
@@ -41,8 +42,10 @@ Older Javadocs:
 
 ### Stable versions
 
+* 2.4:
+    * [2.4.0](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.4.0/jackson-core-2.4.0.jar ) (29-May-2014)
 * 2.3:
- * [2.3.3](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.3.3/jackson-core-2.3.3.jar ) (10-Apr-2013)
+ * [2.3.3](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.3.3/jackson-core-2.3.3.jar ) (10-Apr-2014)
 * 2.2:
  * [2.2.3](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.2.3/jackson-core-2.2.3.jar ) (23-Aug-2013)
 * 2.1:
