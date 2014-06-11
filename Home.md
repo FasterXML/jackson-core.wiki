@@ -42,15 +42,17 @@ Older Javadocs:
 
 ### Stable versions
 
-* 2.4:
+Note: designation in parenthesis indicates whether new patch releases may be issued for branch -- typically we try to keep 2 open branches.
+
+* 2.4: (open)
     * [2.4.0](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.4.0/jackson-core-2.4.0.jar ) (29-May-2014)
-* 2.3:
+* 2.3: (open -- long-term, last one for Scala 2.9)
  * [2.3.3](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.3.3/jackson-core-2.3.3.jar ) (10-Apr-2014)
-* 2.2:
- * [2.2.3](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.2.3/jackson-core-2.2.3.jar ) (23-Aug-2013)
-* 2.1:
+* 2.2: (closed)
+ * [2.2.4](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.2.4/jackson-core-2.2.4.jar ) (10-Jun-2014)
+* 2.1: (closed)
  * [2.1.5](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.1.5/jackson-core-2.1.5.jar ) (02-May-2013)
-* 2.0:
+* 2.0: (closed)
  * [[2.0.6 | http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.0.6/jackson-core-2.0.6.jar ]] (05-Sep-2012)
 
 ### Snapshots
