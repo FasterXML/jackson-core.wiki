@@ -44,15 +44,15 @@ Older Javadocs:
 
 Note: designation in parenthesis indicates whether new patch releases may be issued for branch -- typically we try to keep 2 open branches.
 
-* 2.4: (open)
+* 2.4 (open)
     * [2.4.1](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.4.1/jackson-core-2.4.1.jar ) (16-Jun-2014)
-* 2.3: (open -- long-term, last one for Scala 2.9)
+* 2.3 (open -- long-term, last minor version with Scala 2.9 support)
  * [2.3.4](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.3.4/jackson-core-2.3.4.jar ) (17-Jul-2014)
-* 2.2: (closed)
+* 2.2
  * [2.2.4](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.2.4/jackson-core-2.2.4.jar ) (10-Jun-2014)
-* 2.1: (closed)
+* 2.1
  * [2.1.5](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.1.5/jackson-core-2.1.5.jar ) (02-May-2013)
-* 2.0: (closed)
+* 2.0
  * [[2.0.6 | http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.0.6/jackson-core-2.0.6.jar ]] (05-Sep-2012)
 
 ### Snapshots
