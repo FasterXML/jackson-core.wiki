@@ -21,3 +21,8 @@ These features determine if and how canonicalization of JSON Object property nam
     * NOTE: hashing in use is NOT the same as what `java.lang.String` used with JDK 7 and before, and is therefore NOT vulnerable to the same attack (i.e. need attack specifically tailored to attack Jackson's hashing scheme)
     * In unlikely event that the exception is triggered for valid data, it may make sense to either disable this feature, or to disable canonicalization. However, Jackson authors would also like to be notified for such usage as it may point to an issue with hashing scheme -- so please file an issue if you encounter this problem.
     * Only relevant if canonicalization is enabled
+
+## Related
+
+* [Generator Features](JsonGenerator Features)
+* [Parser Features](JsonParser Features)
