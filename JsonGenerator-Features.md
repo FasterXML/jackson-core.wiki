@@ -8,7 +8,7 @@ For example:
     f.enable(JsonGenerator.Feature.ESCAPE_NON_ASCII);
     f.disable(JsonGenerator.Feature.AUTO_CLOSE_TARGET);
     JsonGenerator g = f.createGenerator(destination);
-    p.enable(JsonGenerator.Feature.STRICT_DUPLICATE_DETECTION);
+    g.enable(JsonGenerator.Feature.STRICT_DUPLICATE_DETECTION);
 
 ## General notes
 
