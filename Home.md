@@ -27,7 +27,7 @@ Streaming API defines sets of simple on/off features:
 
 Older Javadocs:
 
-* See [[1.x Javadocs | http://wiki.fasterxml.com/JacksonJavaDocs]] page.
+* [[1.9 | http://FasterXML.github.com/jackson-core/javadoc/1.9/]]
 
 ### Related
 
