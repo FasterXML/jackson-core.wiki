@@ -17,6 +17,8 @@ Streaming API defines sets of simple on/off features:
 
 ## Javadocs
 
+### 2.x
+
 * [[2.6 | http://FasterXML.github.com/jackson-core/javadoc/2.6/]]
 * [[2.5 | http://FasterXML.github.com/jackson-core/javadoc/2.5/]]
 * [[2.4 | http://FasterXML.github.com/jackson-core/javadoc/2.4/]]
@@ -25,7 +27,9 @@ Streaming API defines sets of simple on/off features:
 * [[2.1 | http://FasterXML.github.com/jackson-core/javadoc/2.1.1/]]
 * [[2.0 | http://FasterXML.github.com/jackson-core/javadoc/2.0.6/]]
 
-Older Javadocs:
+### 1.x
+
+(note: Jackson 1.x did NOT separate javadocs by component, so this includes ALL parts, streaming parser, mapper/databind, extensions)
 
 * [[1.9 | http://FasterXML.github.com/jackson-core/javadoc/1.9/]]
 
