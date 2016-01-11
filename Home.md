@@ -51,6 +51,8 @@ Streaming API defines sets of simple on/off features:
 
 Note: designation in parenthesis indicates whether new patch releases may be issued for branch -- typically we try to keep 2 open branches.
 
+* 2.7 (open)
+    * [2.7.0](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.7.0/jackson-core-2.7.0.jar) (10-Jan-2016)
 * 2.6 (open)
     * [2.6.4](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.6.4/jackson-core-2.6.4.jar) (05-Dec-2015)
 * 2.5 (closed)
