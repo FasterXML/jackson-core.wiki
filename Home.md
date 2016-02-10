@@ -37,7 +37,7 @@ Streaming API defines sets of simple on/off features:
 ### Related
 
 * [FasterXML Jackson Wiki](http://wiki.fasterxml.com/JacksonHome) has documentation for all Jackson 1.x modules (much of which is still relevant for 2.x as well)
-* [Jackson-docs](../jackson-docs) is the Jackson 2.x documentation hub
+* [Jackson-docs](https://github.com/FasterXML/jackson-docs) is the Jackson 2.x documentation hub
 * [Jackson Github portal](../jackson) contains links to all official Jackson components
 
 ### External
