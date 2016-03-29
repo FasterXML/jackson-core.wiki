@@ -36,7 +36,6 @@ Settings can be divided in couple of loose categories, as follows.
     * Supported for: JSON (YAML allows by default)
     * For JSON: enabling the feature allows recognition and handling of "hash comments" (# .... )
 * **ALLOW_UNQUOTED_FIELD_NAMES** (default: false)
-    *
     * Supported for: JSON
 * **ALLOW_SINGLE_QUOTES** (default: false)
     * Supported for: JSON
@@ -47,7 +46,10 @@ Settings can be divided in couple of loose categories, as follows.
 * **ALLOW_NUMERIC_LEADING_ZEROS** (default: false)
     * Supported for: JSON
 * **ALLOW_NON_NUMERIC_NUMBERS** (default: false)
-    * Supported for: JSON   
+    * Supported for: JSON
+* **ALLOW_MISSING_VALUES** (default: false) (since 2.8)
+    * Allow translation of "missing" values (white-space between two commas, in JSON Array context) into `null` values, instead of an exception
+    * Supported for: JSON
 
 ##  Additional input validation
 
