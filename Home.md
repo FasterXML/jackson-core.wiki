@@ -19,6 +19,7 @@ Streaming API defines sets of simple on/off features:
 
 ### 2.x
 
+* [[2.8 | http://FasterXML.github.com/jackson-core/javadoc/2.8/]]
 * [[2.7 | http://FasterXML.github.com/jackson-core/javadoc/2.7/]]
 * [[2.6 | http://FasterXML.github.com/jackson-core/javadoc/2.6/]]
 * [[2.5 | http://FasterXML.github.com/jackson-core/javadoc/2.5/]]
@@ -51,10 +52,12 @@ Streaming API defines sets of simple on/off features:
 
 Note: designation in parenthesis indicates whether new patch releases may be issued for branch -- typically we try to keep 2 open branches.
 
+* 2.8 (open)
+    * [2.8.0](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.8.0/jackson-core-2.8.0.jar) (04-Jul-2016)
 * 2.7 (open)
-    * [2.7.0](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.7.0/jackson-core-2.7.0.jar) (10-Jan-2016)
-* 2.6 (open)
-    * [2.6.4](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.6.4/jackson-core-2.6.4.jar) (05-Dec-2015)
+    * [2.7.5](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.7.5/jackson-core-2.7.5.jar) (11-Jun-2016)
+* 2.6 (closed)
+    * [2.6.6](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.6.6/jackson-core-2.6.6.jar) (05-Apr-2016)
 * 2.5 (closed)
     * [2.5.5](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.5.5/jackson-core-2.5.5.jar) (05-Dec-2015)
 * 2.4 (closed)
