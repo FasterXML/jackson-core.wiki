@@ -19,7 +19,7 @@ Streaming API defines sets of simple on/off features:
 
 ### 2.x
 
-* [[2.9 (pr3) | http://FasterXML.github.com/jackson-core/javadoc/2.9.pr3/]]
+* [2.9](http://FasterXML.github.com/jackson-core/javadoc/2.9/)
 * [[2.8 | http://FasterXML.github.com/jackson-core/javadoc/2.8/]]
 * [[2.7 | http://FasterXML.github.com/jackson-core/javadoc/2.7/]]
 * [[2.6 | http://FasterXML.github.com/jackson-core/javadoc/2.6/]]
@@ -53,8 +53,10 @@ Streaming API defines sets of simple on/off features:
 
 Note: designation in parenthesis indicates whether new patch releases may be issued for branch -- typically we try to keep 2 open branches.
 
+* 2.9 (open)
+    * [2.9.0](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.9.0/jackson-core-2.9.0.jar) (30-Jul-2017)
 * 2.8 (open)
-    * [2.8.8](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.8.8/jackson-core-2.8.8.jar) (05-Apr-2017)
+    * [2.8.9](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.8.9/jackson-core-2.8.9.jar) (12-Jun-2017)
 * 2.7 (open)
     * [2.7.9](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.7.9/jackson-core-2.7.9.jar) (04-Feb-2017)
 * 2.6 (closed)
@@ -76,11 +78,13 @@ Note: designation in parenthesis indicates whether new patch releases may be iss
 
 Snapshots can be found from Sonatype Maven Snapshot repository:
 
-    <snapshotRepository>
-      <id>sonatype-nexus-snapshots</id>
-      <name>Sonatype Nexus Snapshots</name>
-      <url>https://oss.sonatype.org/content/repositories/snapshots</url>
-    </snapshotRepository>
+```xml
+<snapshotRepository>
+  <id>sonatype-nexus-snapshots</id>
+  <name>Sonatype Nexus Snapshots</name>
+  <url>https://oss.sonatype.org/content/repositories/snapshots</url>
+</snapshotRepository>
+```
 
 ### Older versions (1.x)
 
