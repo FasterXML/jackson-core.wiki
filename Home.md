@@ -49,14 +49,17 @@ Streaming API defines sets of simple on/off features:
 
 ## Download
 
-### Stable versions
+### Links to recent versions
 
 Note: designation in parenthesis indicates whether new patch releases may be issued for branch -- typically we try to keep 2 open branches.
 
+Note: this list is often out-of-date with respect to actual latest release from each branch.
+For more up-to-date information, check out Maven Central or [Mvn Repository](http://mvnrepository.com/).
+
 * 2.9 (open)
-    * [2.9.0](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.9.0/jackson-core-2.9.0.jar) (30-Jul-2017)
+    * [2.9.2](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.9.2/jackson-core-2.9.2.jar) (14-Oct-2017)
 * 2.8 (open)
-    * [2.8.9](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.8.9/jackson-core-2.8.9.jar) (12-Jun-2017)
+    * [2.8.10](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.8.10/jackson-core-2.8.10.jar) (24-Aug-2017)
 * 2.7 (open)
     * [2.7.9](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.7.9/jackson-core-2.7.9.jar) (04-Feb-2017)
 * 2.6 (closed)
