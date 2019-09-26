@@ -19,12 +19,13 @@ Streaming API defines sets of simple on/off features:
 
 ### 2.x
 
+* [2.10](http://FasterXML.github.com/jackson-core/javadoc/2.10/)
 * [2.9](http://FasterXML.github.com/jackson-core/javadoc/2.9/)
-* [[2.8 | http://FasterXML.github.com/jackson-core/javadoc/2.8/]]
-* [[2.7 | http://FasterXML.github.com/jackson-core/javadoc/2.7/]]
-* [[2.6 | http://FasterXML.github.com/jackson-core/javadoc/2.6/]]
-* [[2.5 | http://FasterXML.github.com/jackson-core/javadoc/2.5/]]
-* [[2.4 | http://FasterXML.github.com/jackson-core/javadoc/2.4/]]
+* [2.8](http://FasterXML.github.com/jackson-core/javadoc/2.8/)
+* [2.7](http://FasterXML.github.com/jackson-core/javadoc/2.7/)
+* [2.6](http://FasterXML.github.com/jackson-core/javadoc/2.6/)
+* [2.5](http://FasterXML.github.com/jackson-core/javadoc/2.5/)
+* [2.4](http://FasterXML.github.com/jackson-core/javadoc/2.4/)
 * [[2.3 | http://FasterXML.github.com/jackson-core/javadoc/2.3.0/]]
 * [[2.2 | http://FasterXML.github.com/jackson-core/javadoc/2.2.0/]]
 * [[2.1 | http://FasterXML.github.com/jackson-core/javadoc/2.1.1/]]
@@ -45,7 +46,6 @@ Streaming API defines sets of simple on/off features:
 ### External
 
 * [CowTalk Blog](http://cowtowncoder.com/blog/blog.html) is a Blog specialized on Jackson
-* [Jackson Users](http://jackson-users.ning.com) is a Jackson users' discussion forum
 
 ## Download
 
@@ -56,11 +56,13 @@ Note: designation in parenthesis indicates whether new patch releases may be iss
 Note: this list is often out-of-date with respect to actual latest release from each branch.
 For more up-to-date information, check out Maven Central or [Mvn Repository](http://mvnrepository.com/).
 
+* 2.10 (open)
+    * [2.10.0](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.10.0/jackson-core-2.10.0.jar) (26-Sep-2019)
 * 2.9 (open)
-    * [2.9.2](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.9.2/jackson-core-2.9.2.jar) (14-Oct-2017)
-* 2.8 (open)
+    * [2.9.10](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.9.10/jackson-core-2.9.10.jar) (Sep 2019)
+* 2.8 (closed)
     * [2.8.10](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.8.10/jackson-core-2.8.10.jar) (24-Aug-2017)
-* 2.7 (open)
+* 2.7 (closed)
     * [2.7.9](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.7.9/jackson-core-2.7.9.jar) (04-Feb-2017)
 * 2.6 (closed)
     * [2.6.6](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.6.6/jackson-core-2.6.6.jar) (05-Apr-2016)
@@ -82,7 +84,3 @@ Snapshots can be found from Sonatype Maven Snapshot repository:
   <url>https://oss.sonatype.org/content/repositories/snapshots</url>
 </snapshotRepository>
 ```
-
-### Older versions (1.x)
-
-For earlier (1.x) Jackson versions, go to the [[Old Download page | http://wiki.fasterxml.com/JacksonDownload]]
