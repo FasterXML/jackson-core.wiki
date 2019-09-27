@@ -16,8 +16,8 @@ to separate JSON-specific features from general "format-agnostic" features.
 
 * [JsonFactory.Feature](JsonFactory-Features)
 * 2.9 and before
-    * [JsonGenerator.Feature](JsonGenerator-Features) (pre-2.10)
     * [JsonParser.Feature](JsonParser-Features) (pre-2.10)
+    * [JsonGenerator.Feature](JsonGenerator-Features) (pre-2.10)
 * 2.10 and after
     * General
         * [StreamReadFeature](StreamReadFeatures) (2.10+)
