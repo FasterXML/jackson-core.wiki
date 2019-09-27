@@ -32,6 +32,11 @@ Settings can be divided in couple of loose categories, as follows.
         * If feature is set ```false```, an exception is thrown if such a character is encountered.
     * Maps to ```JsonParser.Feature.ALLOW_UNQUOTED_CONTROL_CHARS``` (Note the naming difference!)
 * **ALLOW_NON_NUMERIC_NUMBERS** (default: false)
+    * Feature that allows parser to recognize set of "Not-a-Number" (NaN) tokens as legal floating number values (similar to how many other data formats and programming language source code allows it).
+    * Specific subset contains values that [XML Schema](http://www.w3.org/TR/xmlschema-2/) (see section 3.2.4.1, Lexical Representation) allows (tokens are quoted contents, not including quotes):
+        * "INF" (for positive infinity), as well as alias of "Infinity"
+        * "-INF" (for negative infinity), alias "-Infinity"
+        * "NaN" (for other not-a-numbers, like result of division by zero)
     * Maps to ```JsonParser.Feature.ALLOW_NON_NUMERIC_NUMBERS```
 * **ALLOW_MISSING_VALUES** (default: false)
     * Allow translation of "missing" values (white-space between two commas, in JSON Array context) into `null` values, instead of an exception
