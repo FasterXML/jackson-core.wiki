@@ -12,6 +12,15 @@ JsonParser p = f.createParser(jsonSource);
 p.enable(JsonParser.Feature.STRICT_DUPLICATE_DETECTION);
 ```
 
+## Status
+
+Jackson 2.10 introduced Feature refactoring so that entries specified here we split into 2 new features
+
+* [StreamReadFeature](StreamReadFeatures): dataformat-agnostic features (usable on all format backends)
+* [JsonReadFeature](JsonReadFeatures) (only usable on JSON backend)
+
+These new features are mapped to old ones, wherever those exist: for backward-compatibility reason you can use either new settings, or old ones described here. With 3.0, only new ones will be usable.
+
 ## General Notes
 
 Although use of these features is shared by all data format modules (and despite many format modules specifying additional format-specific features), not all features listed here apply to all data formats. Sometimes choice of addition of a feature for specific format module, and generic generator feature is arbitrary.
@@ -24,6 +33,7 @@ Settings can be divided in couple of loose categories, as follows.
 ## Low-level I/O handling features
 
 * **AUTO_CLOSE_SOURCE** (default: true)
+   * (in 2.10) Maps to ```StreamReadFeature.AUTO_CLOSE_SOURCE`
 
 ## Support for non-standard data format constructs
 
@@ -54,9 +64,11 @@ Settings can be divided in couple of loose categories, as follows.
 ##  Additional input validation
 
 * **STRICT_DUPLICATE_DETECTION** (default: false) (added in `2.3`)
+   * (in 2.10) Maps to ```StreamReadFeature.STRICT_DUPLICATE_DETECTION`
 
 * **IGNORE_UNDEFINED** (default: false) (added in `2.6`)
     * With formats that require Schema for parsing (like Avro, Protobuf, CSV), determines what happens if decoded encounters content that Schema has no definition for: if disabled, exception is thrown; if enabled, such content is quietly ignored.
     * Supported for: Avro, CSV
     * Note: setting has no effect on `Avro` since it has no mechanism for recognizing such "unknown" content -- there is no way for decoder to ignore such content and instead a decoding error is thrown (or data corruption occurs)
+   * (in 2.10) Maps to ```StreamReadFeature.IGNORE_UNDEFINED`
 
