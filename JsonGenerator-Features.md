@@ -60,5 +60,3 @@ Settings can be divided in couple of loose categories, as follows.
 * **IGNORE_UNKNOWN** (default: 2.5)
     * Feature that determines what happens if generator is asked to write a field with name that is not declared by Schema assigned to generator: if enabled, it is quietly ignored; if disable, an exception is thrown
     * Currently supported for: Avro, CSV, Protobuf (2.6)
-
-
