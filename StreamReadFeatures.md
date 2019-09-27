@@ -6,7 +6,7 @@ This set of features was added in Jackson 2.10, split off from earlier [JsonPars
 It contains features that are "dataformat agnostic", that is, affect all (or at least more than one)
 format backends, not just JSON backend.
 
-Note with 2.10 and later 2.x version there is overlap between new and old features: Jackson will keep "same" settings in sync so you can whichever; but recommendation is to use newer set of features to ease migration to 3.0.
+Note: with 2.10 and later 2.x version there is overlap between new and old features: Jackson will keep "same" settings in sync so you can whichever; but recommendation is to use newer set of features to ease migration to 3.0.
 
 # Features
 
