@@ -10,6 +10,15 @@ For example:
     JsonGenerator g = f.createGenerator(destination);
     g.enable(JsonGenerator.Feature.STRICT_DUPLICATE_DETECTION);
 
+## Status
+
+Jackson 2.10 introduced Feature refactoring so that entries specified here we split into 2 new features
+
+* [StreamWriteFeature](StreamWriteFeatures): dataformat-agnostic features (usable on all format backends)
+* [JsonWriteFeature](JsonWriteFeatures) (only usable on JSON backend)
+
+These new features are mapped to old ones, wherever those exist: for backward-compatibility reason you can use either new settings, or old ones described here. With 3.0, only new ones will be usable.
+
 ## General notes
 
 Although use of these features is shared by all data format modules (and despite many format modules specifying additional format-specific features), not all features listed here apply to all data formats.
