@@ -14,6 +14,7 @@ Settings can be divided in couple of loose categories, as follows.
 ## Support for non-standard JSON content (deviations from JSON specification)
 
 * **ALLOW_BACKSLASH_ESCAPING_ANY_CHARACTER** (default: false)
+    * Feature that can be enabled to accept quoting of all character using backslash quoting mechanism: if not enabled, only characters that are explicitly listed by JSON specification can be escaped (see JSON spec for small list of these characters)
     * Maps to ```JsonParser.Feature.ALLOW_BACKSLASH_ESCAPING_ANY_CHARACTER```
 * **ALLOW_JAVA_COMMENTS** (default: false) (for textual formats with concept of comments)
     * Enabling the feature allows recognition and handling of "C comments" (/* ... */) and "C++ comments" (// ....)
