@@ -20,7 +20,7 @@ Settings can be divided in couple of loose categories, as follows.
     * Maps to ```JsonParser.Feature.ALLOW_COMMENTS``` (note naming difference!)
 * **ALLOW_YAML_COMMENTS** (default: false)
     * For JSON: enabling the feature allows recognition and handling of "hash comments" (# .... )
-    * Maps to ```JsonParser.Feature.ALLOW_YAML_COMMENTS` ``
+    * Maps to ```JsonParser.Feature.ALLOW_YAML_COMMENTS```
 * **ALLOW_UNQUOTED_FIELD_NAMES** (default: false)
     * Feature that determines whether parser will allow use of unquoted field names (which is allowed by Javascript, for example, but not by JSON specification).
     * Maps to ```JsonParser.Feature.ALLOW_UNQUOTED_FIELD_NAMES```
