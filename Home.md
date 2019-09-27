@@ -9,11 +9,22 @@ If so, they may want to repackage artifacts to reflect their choice of license t
 
 ## Documentation
 
-Streaming API defines sets of simple on/off features:
+Streaming API defines sets of simple on/off features.
+Jackson 2.10 introduced a change in how features are structured so that
+earlier `JsonParser.Feature`/`JsonGenerator.Feature` set was split into 4 new types,
+to separate JSON-specific features from general "format-agnostic" features.
 
 * [JsonFactory.Feature](JsonFactory-Features)
-* [JsonGenerator.Feature](JsonGenerator-Features)
-* [JsonParser.Feature](JsonParser-Features)
+* 2.9 and before
+    * [JsonGenerator.Feature](JsonGenerator-Features) (pre-2.10)
+    * [JsonParser.Feature](JsonParser-Features) (pre-2.10)
+* 2.10 and after
+    * General
+        * [StreamReadFeature](StreamReadFeatures) (2.10+)
+        * [StreamWriteFeature](StreamWriteFeatures) (2.10+)
+    * JSON-specific
+        * [JsonReadFeature](JsonReadFeatures) (2.10+)
+        * [JsonWriteFeature](JsonWriteFeatures) (2.10+)
 
 ## Javadocs
 
@@ -64,14 +75,7 @@ For more up-to-date information, check out Maven Central or [Mvn Repository](htt
     * [2.8.10](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.8.10/jackson-core-2.8.10.jar) (24-Aug-2017)
 * 2.7 (closed)
     * [2.7.9](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.7.9/jackson-core-2.7.9.jar) (04-Feb-2017)
-* 2.6 (closed)
-    * [2.6.6](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.6.6/jackson-core-2.6.6.jar) (05-Apr-2016)
-* 2.5 (closed)
-    * [2.5.5](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.5.5/jackson-core-2.5.5.jar) (05-Dec-2015)
-* 2.4 (closed)
-    * [2.4.6](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.4.6/jackson-core-2.4.6.jar) (23-Apr-2015)
-* 2.3 (theoretically open -- long-term, last minor version with Scala 2.9 support)
-    * [2.3.5](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.3.5/jackson-core-2.3.5.jar ) (13-Jan-2015)
+* ... for older versions, have a look at http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/
 
 ### Snapshots
 
