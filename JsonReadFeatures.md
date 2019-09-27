@@ -28,10 +28,10 @@ Settings can be divided in couple of loose categories, as follows.
 * **ALLOW_SINGLE_QUOTES** (default: false)
     * Feature that determines whether parser will allow use of single quotes (apostrophe, character "'") for quoting JSON Strings (names and String values). If so, this is in addition to other acceptable markers.
     * Maps to ```JsonParser.Feature.ALLOW_SINGLE_QUOTES```
-* **ALLOW_UNESCAPED_CONTROL_CHARS** (default: false)
-    * Feature that determines whether parser will allow JSON Strings to contain unescaped control characters (ASCII characters with value less than 32, including tab and line feed characters) or not.
-        * If feature is set ```false```, an exception is thrown if such a character is encountered.
-    * Maps to ```JsonParser.Feature.ALLOW_UNQUOTED_CONTROL_CHARS``` (Note the naming difference!)
+* ***ALLOW_LEADING_ZEROS_FOR_NUMBERS*** (default: false)
+    * Feature that determines whether parser will allow JSON integral numbers to start with additional (ignorable) zeroes (like: 000001).
+    * If enabled, no exception is thrown, and extra zeroes are silently ignored (and not included in textual representation exposed via ```JsonParser.getText()```.
+    * Maps to ```JsonParser.Feature.ALLOW_NUMERIC_LEADING_ZEROS``` (Note the naming difference!)
 * **ALLOW_NON_NUMERIC_NUMBERS** (default: false)
     * Feature that allows parser to recognize set of "Not-a-Number" (NaN) tokens as legal floating number values (similar to how many other data formats and programming language source code allows it).
     * Specific subset contains values that [XML Schema](http://www.w3.org/TR/xmlschema-2/) (see section 3.2.4.1, Lexical Representation) allows (tokens are quoted contents, not including quotes):
@@ -42,7 +42,11 @@ Settings can be divided in couple of loose categories, as follows.
 * **ALLOW_MISSING_VALUES** (default: false)
     * Allow translation of "missing" values (white-space between two commas, in JSON Array context) into `null` values, instead of an exception
     * Maps to ```JsonParser.Feature.ALLOW_MISSING_VALUES```
-* ***ALLOW_LEADING_ZEROS_FOR_NUMBERS*** (default: false)
-    * Feature that determines whether parser will allow JSON integral numbers to start with additional (ignorable) zeroes (like: 000001).
-    * If enabled, no exception is thrown, and extra zeroes are silently ignored (and not included in textual representation exposed via ```JsonParser.getText()```.
-    * Maps to ```JsonParser.Feature.ALLOW_NUMERIC_LEADING_ZEROS``` (Note the naming difference!)
+* **ALLOW_TRAILING_COMMA** (default: false)
+    * Feature that determines whether ```JsonParser``` will allow for a single trailing comma following the final value (in an Array) or member (in an Object). These commas will simply be ignored.
+    * For example, when this feature is enabled, ```[true,true,]` is equivalent to `[true, true]``` and ```{"a": true,}``` is equivalent to ```{"a": true}```.
+    * Maps to ```JsonParser.Feature.ALLOW_TRAILING_COMMA```
+* **ALLOW_UNESCAPED_CONTROL_CHARS** (default: false)
+    * Feature that determines whether parser will allow JSON Strings to contain unescaped control characters (ASCII characters with value less than 32, including tab and line feed characters) or not.
+        * If feature is set ```false```, an exception is thrown if such a character is encountered.
+    * Maps to ```JsonParser.Feature.ALLOW_UNQUOTED_CONTROL_CHARS``` (Note the naming difference!)
