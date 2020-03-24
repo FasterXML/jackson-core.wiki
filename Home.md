@@ -69,7 +69,7 @@ Note: this list is often out-of-date with respect to actual latest release from 
 For more up-to-date information, check out Maven Central or [Mvn Repository](http://mvnrepository.com/).
 
 * 2.10 (open)
-    * [2.10.0](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.10.0/jackson-core-2.10.0.jar) (26-Sep-2019)
+    * [2.10.3](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.10.3/jackson-core-2.10.3.jar) (03-Mar-2020)
 * 2.9 (open)
     * [2.9.10](http://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.9.10/jackson-core-2.9.10.jar) (Sep 2019)
 * 2.8 (closed)
