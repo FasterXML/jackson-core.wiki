@@ -30,6 +30,7 @@ to separate JSON-specific features from general "format-agnostic" features.
 
 ### 2.x
 
+* [2.11 (rc1)](http://FasterXML.github.com/jackson-core/javadoc/2.11.rc1/) (NOTE: pre-release / release candidate)
 * [2.10](http://FasterXML.github.com/jackson-core/javadoc/2.10/)
 * [2.9](http://FasterXML.github.com/jackson-core/javadoc/2.9/)
 * [2.8](http://FasterXML.github.com/jackson-core/javadoc/2.8/)
