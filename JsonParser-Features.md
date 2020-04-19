@@ -67,10 +67,10 @@ Settings can be divided in couple of loose categories, as follows.
         * `{ "value" : 42, }
     * Supported for: JSON
 
-##  Additional input validation
+## Additional input validation
 
 * **STRICT_DUPLICATE_DETECTION** (default: false) (added in `2.3`)
-   * (in 2.10) Maps to ```StreamReadFeature.STRICT_DUPLICATE_DETECTION`
+    * (in 2.10) Maps to ```StreamReadFeature.STRICT_DUPLICATE_DETECTION`
 
 * **IGNORE_UNDEFINED** (default: false) (added in `2.6`)
     * With formats that require Schema for parsing (like Avro, Protobuf, CSV), determines what happens if decoded encounters content that Schema has no definition for: if disabled, exception is thrown; if enabled, such content is quietly ignored.
@@ -78,3 +78,10 @@ Settings can be divided in couple of loose categories, as follows.
     * Note: setting has no effect on `Avro` since it has no mechanism for recognizing such "unknown" content -- there is no way for decoder to ignore such content and instead a decoding error is thrown (or data corruption occurs)
    * (in 2.10) Maps to ```StreamReadFeature.IGNORE_UNDEFINED`
 
+## Misc other
+
+* **INCLUDE_SOURCE_IN_LOCATION** (defalt: true) (added in `2.9`)
+    * Feature that determines whether {@link JsonLocation} (for exceptions and direct location access) instances should be constructed with reference to source or not.
+    * If feature is disabled, no source reference is passed and source is only indicated as "UNKNOWN"
+    * Most common reason for disabling this feature is to avoid leaking internal information; this may be done for security reasons.
+    * (in 2.10) Maps to ```StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION`
