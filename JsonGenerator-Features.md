@@ -32,12 +32,12 @@ Settings can be divided in couple of loose categories, as follows.
 
 * **AUTO_CLOSE_TARGET** (default: true)
     * Feature that determines whether underlying target (`OutputStream`, `Writer`) should be automatically closed even if target is not "owned" by generator (owning means that target was constructed by Jackson, not caller, and Jackson is responsible for closing it), but `close()` is called on generator
-* **FLUSH_PASSED_TO_STREAM** (default: true)
-    * Feature that determines whether call to `JsonGenerator.flush()` will also call `flush()` on underlying target; if disabled, `flush()` will only write unflushed content; if enabled, will also call `flush()` on it.
 * **AUTO_CLOSE_JSON_CONTENT** (default: true)
     * Feature that determines what happens when generator is closed, but underlying token stream does not yet contain all closing tokens needed to construct balanced structure (for example: JSON content is missing closing ']' and/or '}' markers for Arrays and Objects).
     * If enabled, missing closing tokens are automatically written; if disabled, no additional work is done. No exception is thrown in either case.
     * Disabling this feature may be occasionally useful when writing "unbalanced" snippets of JSON.
+* **FLUSH_PASSED_TO_STREAM** (default: true)
+    * Feature that determines whether call to `JsonGenerator.flush()` will also call `flush()` on underlying target; if disabled, `flush()` will only write unflushed content; if enabled, will also call `flush()` on it.
 
 ### Content escaping/quoting/encoding
 
@@ -48,9 +48,9 @@ Settings can be divided in couple of loose categories, as follows.
 * **QUOTE_NON_NUMERIC_NUMBERS** (default: true)
     * Applicable to textual data formats that have distinction between quoted values (Strings), and unquoted numeric values.
     * Currently supported for: JSON
+* **ESCAPE_NON_ASCII** (default: false)
 * **WRITE_NUMBERS_AS_STRINGS** (default: false)
 * **WRITE_BIGDECIMAL_AS_PLAIN** (default: false) (since 2.3)
-* **ESCAPE_NON_ASCII** (default: false)
 
 ### Format validation/schema features
 
