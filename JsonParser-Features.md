@@ -60,23 +60,25 @@ Settings can be divided in couple of loose categories, as follows.
 * **ALLOW_MISSING_VALUES** (default: false) (since 2.8)
     * Allow translation of "missing" values (white-space between two commas, in JSON Array context) into `null` values, instead of an exception
     * Supported for: JSON
+    * (in 2.10) Maps to ```JsonReadFeature.ALLOW_MISSING_VALUES```
 * **ALLOW_TRAILING_COMMA** (default: false) (since 2.9)
     * Allow for a single "trailing" comma (one that comes after the last Array value or Object entry
     * If enabled, would accept following non-standard values:
         * `[ 1, 2, 3, ]`
         * `{ "value" : 42, }
     * Supported for: JSON
+    * (in 2.10) Maps to ```JsonReadFeature.ALLOW_TRAILING_COMMA```
 
 ## Additional input validation
 
 * **STRICT_DUPLICATE_DETECTION** (default: false) (added in `2.3`)
-    * (in 2.10) Maps to ```StreamReadFeature.STRICT_DUPLICATE_DETECTION`
+    * (in 2.10) Maps to ```StreamReadFeature.STRICT_DUPLICATE_DETECTION```
 
 * **IGNORE_UNDEFINED** (default: false) (added in `2.6`)
     * With formats that require Schema for parsing (like Avro, Protobuf, CSV), determines what happens if decoded encounters content that Schema has no definition for: if disabled, exception is thrown; if enabled, such content is quietly ignored.
     * Supported for: Avro, CSV
     * Note: setting has no effect on `Avro` since it has no mechanism for recognizing such "unknown" content -- there is no way for decoder to ignore such content and instead a decoding error is thrown (or data corruption occurs)
-   * (in 2.10) Maps to ```StreamReadFeature.IGNORE_UNDEFINED`
+   * (in 2.10) Maps to ```StreamReadFeature.IGNORE_UNDEFINED```
 
 ## Misc other
 
@@ -84,4 +86,4 @@ Settings can be divided in couple of loose categories, as follows.
     * Feature that determines whether {@link JsonLocation} (for exceptions and direct location access) instances should be constructed with reference to source or not.
     * If feature is disabled, no source reference is passed and source is only indicated as "UNKNOWN"
     * Most common reason for disabling this feature is to avoid leaking internal information; this may be done for security reasons.
-    * (in 2.10) Maps to ```StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION`
+    * (in 2.10) Maps to ```StreamReadFeature.INCLUDE_SOURCE_IN_LOCATION```
