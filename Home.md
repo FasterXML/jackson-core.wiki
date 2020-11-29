@@ -30,6 +30,7 @@ to separate JSON-specific features from general "format-agnostic" features.
 
 ### 2.x
 
+* [2.12](http://FasterXML.github.com/jackson-core/javadoc/2.12/)
 * [2.11](http://FasterXML.github.com/jackson-core/javadoc/2.11/)
 * [2.10](http://FasterXML.github.com/jackson-core/javadoc/2.10/)
 * [2.9](http://FasterXML.github.com/jackson-core/javadoc/2.9/)
@@ -67,6 +68,8 @@ Note: designation in parenthesis indicates whether new patch releases may be iss
 Note: this list is often out-of-date with respect to actual latest release from each branch.
 For more up-to-date information, check out Maven Central or [Mvn Repository](http://mvnrepository.com/).
 
+* 2.12 (open)
+    * [2.12.0](https://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.12.0/jackson-core-2.12.0.jar) (29-Nov-2020)
 * 2.11 (open)
     * [2.11.0](https://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.11.0/jackson-core-2.11.0.jar) (26-Apr-2020)
 * 2.10 (open)
