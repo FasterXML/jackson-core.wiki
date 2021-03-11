@@ -55,10 +55,6 @@ to separate JSON-specific features from general "format-agnostic" features.
 * [Jackson-docs](https://github.com/FasterXML/jackson-docs) is the Jackson 2.x documentation hub
 * [Jackson Github portal](../jackson) contains links to all official Jackson components
 
-### External
-
-* [CowTalk Blog](http://cowtowncoder.com/blog/blog.html) is a Blog specialized on Jackson
-
 ## Download
 
 ### Links to recent versions
