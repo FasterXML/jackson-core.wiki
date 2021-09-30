@@ -30,6 +30,7 @@ to separate JSON-specific features from general "format-agnostic" features.
 
 ### 2.x
 
+* [2.13](http://FasterXML.github.io/jackson-core/javadoc/2.13/)
 * [2.12](http://FasterXML.github.io/jackson-core/javadoc/2.12/)
 * [2.11](http://FasterXML.github.io/jackson-core/javadoc/2.11/)
 * [2.10](http://FasterXML.github.io/jackson-core/javadoc/2.10/)
@@ -64,11 +65,13 @@ Note: designation in parenthesis indicates whether new patch releases may be iss
 Note: this list is often out-of-date with respect to actual latest release from each branch.
 For more up-to-date information, check out Maven Central or [Mvn Repository](http://mvnrepository.com/).
 
+* 2.13 (open)
+    * [2.13.0](https://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.13.0/jackson-core-2.13.0.jar) (September 2021)
 * 2.12 (open)
-    * [2.12.3](https://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.12.3/jackson-core-2.12.3.jar) (April 2021)
-* 2.11 (open)
+    * [2.12.5](https://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.12.5/jackson-core-2.12.5.jar) (August 2021)
+* 2.11 (closed)
     * [2.11.4](https://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.11.4/jackson-core-2.11.4.jar) (December 2020)
-* 2.10 (open)
+* 2.10 (closed)
     * [2.10.5](https://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.10.5/jackson-core-2.10.5.jar) (July 2020)
 * 2.9 (closed)
     * [2.9.10](https://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.9.10/jackson-core-2.9.10.jar) (Sep 2019)
