@@ -62,3 +62,8 @@ Settings can be divided in couple of loose categories, as follows.
         * If feature is disabled, no source reference is passed and source is only indicated as "UNKNOWN".
         * Most common reason for disabling this feature is to avoid leaking information about internal information; this may be done for security reasons.
     * Maps to `JsonParser.Feature.INCLUDE_SOURCE_IN_LOCATION`
+* **USE_FAST_DOUBLE_PARSER** (default: `false`)
+    * Feature that determines whether we use the built-in {@link Double#parseDouble(String)} code to parse doubles or if we use faster algorithm instead.
+    * Feature is disabled by default for backwards-compatibility reasons (at least in Jackson 2.14)
+
+
