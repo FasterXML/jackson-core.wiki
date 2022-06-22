@@ -33,7 +33,7 @@ Settings can be divided in couple of loose categories, as follows.
 ## Low-level I/O handling features
 
 * **AUTO_CLOSE_SOURCE** (default: true)
-   * (in 2.10) Maps to ```StreamReadFeature.AUTO_CLOSE_SOURCE`
+   * (in 2.10) Maps to `StreamReadFeature.AUTO_CLOSE_SOURCE`
 
 ## Support for non-standard data format constructs
 
@@ -42,21 +42,29 @@ Settings can be divided in couple of loose categories, as follows.
     * Supported for: JSON
     * For JSON: enabling the feature allows recognition and handling of "C comments" (/* ... */) and "C++ comments" (// ....)
     * YAML supports its own "hash comments" regardless of this setting
+   * (in 2.10) Maps to `JsonReadFeature.ALLOW_JAVA_COMMENTS`
 * **ALLOW_YAML_COMMENTS** (default: false)
     * Supported for: JSON (YAML allows by default)
     * For JSON: enabling the feature allows recognition and handling of "hash comments" (# .... )
+   * (in 2.10) Maps to `JsonReadFeature.ALLOW_YAML_COMMENTS`
 * **ALLOW_UNQUOTED_FIELD_NAMES** (default: false)
     * Supported for: JSON
+   * (in 2.10) Maps to `JsonReadFeature.ALLOW_UNQUOTED_FIELD_NAMES`
 * **ALLOW_SINGLE_QUOTES** (default: false)
     * Supported for: JSON
+    * (in 2.10) Maps to `JsonReadFeature.ALLOW_SINGLE_QUOTES`
 * **ALLOW_UNQUOTED_CONTROL_CHARS** (default: false)
     * Supported for: JSON
+    * (in 2.10) Maps to `JsonReadFeature.ALLOW_UNESCAPED_CONTROL_CHARS`
 * **ALLOW_BACKSLASH_ESCAPING_ANY_CHARACTER** (default: false)
     * Supported for: JSON
+    * (in 2.10) Maps to `JsonReadFeature.ALLOW_BACKSLASH_ESCAPING_ANY_CHARACTER`
 * **ALLOW_NUMERIC_LEADING_ZEROS** (default: false)
     * Supported for: JSON
+    * (in 2.10) Maps to `JsonReadFeature.ALLOW_LEADING_ZEROS_FOR_NUMBERS`
 * **ALLOW_NON_NUMERIC_NUMBERS** (default: false)
     * Supported for: JSON
+    * (in 2.10) Maps to `JsonReadFeature.ALLOW_NON_NUMERIC_NUMBERS`
 * **ALLOW_MISSING_VALUES** (default: false) (since 2.8)
     * Allow translation of "missing" values (white-space between two commas, in JSON Array context) into `null` values, instead of an exception
     * Supported for: JSON
