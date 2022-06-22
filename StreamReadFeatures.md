@@ -50,15 +50,15 @@ Settings can be divided in couple of loose categories, as follows.
         * If enabled, parser will check all names within context and report duplicates by throwing a `JsonParseException```; if disabled, parser will not do such checking. Assumption in latter case is that caller takes care of handling duplicates at a higher level: data-binding, for example, has features to specify detection to be done there.
     * Note that enabling this feature will incur performance overhead due to having to store and check additional information: this typically adds 20-30% to execution time for basic parsing (but less time if measured at databind-level, due to other overhead)
     * Maps to `JsonParser.Feature.STRICT_DUPLICATE_DETECTION`
-* **IGNORE_UNDEFINED** (default: ```false```)
+* **IGNORE_UNDEFINED** (default: `false`)
     * With formats that require Schema for parsing (like Avro, Protobuf, CSV), determines what happens if decoded encounters content that Schema has no definition for: if disabled, exception is thrown; if enabled, such content is quietly ignored.
     * Maps to `JsonParser.Feature.IGNORE_UNDEFINED`
 
 ## Misc Other
 
-* **INCLUDE_SOURCE_IN_LOCATION** (default: ```true```)
-    * Feature that determines whether `JsonLocation``` instances should be constructed with reference to source or not.
-        * If source reference is included, its type and contents are included when ```toString()``` method is called (most notably when printing out parse  exception with that location information)
+* **INCLUDE_SOURCE_IN_LOCATION** (default: `true`)
+    * Feature that determines whether `JsonLocation` instances should be constructed with reference to source or not.
+        * If source reference is included, its type and contents are included when `toString()` method is called (most notably when printing out parse  exception with that location information)
         * If feature is disabled, no source reference is passed and source is only indicated as "UNKNOWN".
         * Most common reason for disabling this feature is to avoid leaking information about internal information; this may be done for security reasons.
     * Maps to `JsonParser.Feature.INCLUDE_SOURCE_IN_LOCATION`
