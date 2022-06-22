@@ -60,6 +60,13 @@ Settings can be divided in couple of loose categories, as follows.
 
 ### Datatype co(nv)ersions
 
-* ***WRITE_BIGDECIMAL_AS_PLAIN*** (default: false)
+* ***WRITE_BIGDECIMAL_AS_PLAIN*** (default: `false`)
     * Feature that determines whether `java.math.BigDecimal``` entries are serialized using ```java.math.BigDecimal.toPlainString()``` to prevent values to be written using scientific notation.
     * Maps to ```JsonGenerator.Feature.WRITE_BIGDECIMAL_AS_PLAIN```
+
+### Misc other features
+
+* ***USE_FAST_DOUBLE_WRITER*** (default: `false`) (added in 2.14)
+    * Feature that determines whether to use standard Java code to write floats/doubles (default) or use the Schubfach algorithm which is faster
+    * Enabling this feature may lead to small differences in the precision of the float/double values written to the JSON output.
+    * Feature is disabled by default for backwards compatibility
