@@ -51,6 +51,9 @@ Settings can be divided in couple of loose categories, as follows.
 * **ALLOW_LEADING_DECIMAL_POINT_FOR_NUMBERS** (default: false) (added in `2.11`)
     * Feature that determines whether parser will allow JSON decimal numbers to start with a decimal point (like: `.123`).
     * If enabled, no exception is thrown, and the number is parsed as though a leading 0 had been present.
+* **ALLOW_TRAILING_DECIMAL_POINT_FOR_NUMBERS** (default: false) (added in `2.14`)
+    * Feature that determines whether parser will allow JSON decimal numbers to end with a decimal point with no numbers after (like: `123.`).
+    * If enabled, no exception is thrown, and the number is parsed as if we had trailing `.0` (or, just integer number but type is detected as floating point)
 * **ALLOW_NON_NUMERIC_NUMBERS** (default: false)
     * Feature that allows parser to recognize set of "Not-a-Number" (NaN) tokens as legal floating number values (similar to how many other data formats and programming language source code allows it).
     * Specific subset contains values that [XML Schema](http://www.w3.org/TR/xmlschema-2/) (see section 3.2.4.1, Lexical Representation) allows (tokens are quoted contents, not including quotes):
