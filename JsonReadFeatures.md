@@ -48,6 +48,9 @@ Settings can be divided in couple of loose categories, as follows.
     * Feature that determines whether parser will allow JSON integral numbers to start with additional (ignorable) zeroes (like: 000001).
     * If enabled, no exception is thrown, and extra zeroes are silently ignored (and not included in textual representation exposed via ```JsonParser.getText()```.
     * Maps to ```JsonParser.Feature.ALLOW_NUMERIC_LEADING_ZEROS``` (Note the naming difference!)
+* **ALLOW_LEADING_PLUS_SIGN_FOR_NUMBERS** (default: false) (added in `2.14`)
+    * Feature that determines whether parser will allow JSON decimal numbers to start with a plus sign (like: `+123`).
+    * If enabled, no exception is thrown, and the number is parsed as though a leading sign had not been present.
 * **ALLOW_LEADING_DECIMAL_POINT_FOR_NUMBERS** (default: false) (added in `2.11`)
     * Feature that determines whether parser will allow JSON decimal numbers to start with a decimal point (like: `.123`).
     * If enabled, no exception is thrown, and the number is parsed as though a leading 0 had been present.
