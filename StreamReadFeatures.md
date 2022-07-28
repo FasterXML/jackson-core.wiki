@@ -63,7 +63,7 @@ Settings can be divided in couple of loose categories, as follows.
         * Most common reason for disabling this feature is to avoid leaking information about internal information; this may be done for security reasons.
     * Maps to `JsonParser.Feature.INCLUDE_SOURCE_IN_LOCATION`
 * **USE_FAST_DOUBLE_PARSER** (default: `false`) (added in 2.14)
-    * Feature that determines whether we use the built-in {@link Double#parseDouble(String)} code to parse doubles or if we use faster algorithm instead.
+    * Feature that determines whether we use the built-in `Double#parseDouble(String)` code to parse doubles or if we use faster algorithm instead.
     * Feature is disabled by default for backwards-compatibility reasons (at least in Jackson 2.14)
 
 
