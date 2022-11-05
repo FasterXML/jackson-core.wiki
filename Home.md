@@ -70,7 +70,7 @@ For more up-to-date information, check out Maven Central or [Mvn Repository](htt
     * [2.13.0](https://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.14.0/jackson-core-2.14.0.jar) (November 202)
 * 2.13 (open)
     * [2.13.4](https://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.13.4/jackson-core-2.13.4.jar) (September 2022)
-* 2.12 (open)
+* 2.12 (closed)
     * [2.12.7](https://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.12.7/jackson-core-2.12.7.jar) (May 2022)
 * 2.11 (closed)
     * [2.11.4](https://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.11.4/jackson-core-2.11.4.jar) (December 2020)
