@@ -28,7 +28,7 @@ to separate JSON-specific features from general "format-agnostic" features.
 
 ## Javadocs
 
-* 2.x Javadoc for [jackson-core](https://www.javadoc.io/doc/com.fasterxml.jackson.core/jackson-core/latest)
+* v2.x Javadoc for [jackson-core](https://www.javadoc.io/doc/com.fasterxml.jackson.core/jackson-core/latest)
 * v1.x Javadoc for [jackson-core](https://www.javadoc.io/doc/org.codehaus.jackson/jackson-core-asl/1.9.13) (previous name for this component)
 
 ### Related
