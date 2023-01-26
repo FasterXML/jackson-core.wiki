@@ -28,29 +28,8 @@ to separate JSON-specific features from general "format-agnostic" features.
 
 ## Javadocs
 
-### 2.x
-
-* [2.14](http://FasterXML.github.io/jackson-core/javadoc/2.14/)
-* [2.13](http://FasterXML.github.io/jackson-core/javadoc/2.13/)
-* [2.12](http://FasterXML.github.io/jackson-core/javadoc/2.12/)
-* [2.11](http://FasterXML.github.io/jackson-core/javadoc/2.11/)
-* [2.10](http://FasterXML.github.io/jackson-core/javadoc/2.10/)
-* [2.9](http://FasterXML.github.io/jackson-core/javadoc/2.9/)
-* [2.8](http://FasterXML.github.io/jackson-core/javadoc/2.8/)
-* [2.7](http://FasterXML.github.io/jackson-core/javadoc/2.7/)
-* [2.6](http://FasterXML.github.io/jackson-core/javadoc/2.6/)
-* [2.5](http://FasterXML.github.io/jackson-core/javadoc/2.5/)
-* [2.4](http://FasterXML.github.io/jackson-core/javadoc/2.4/)
-* [2.3](http://FasterXML.github.io/jackson-core/javadoc/2.3/)
-* [2.2](http://FasterXML.github.io/jackson-core/javadoc/2.2/)
-* [2.1](http://FasterXML.github.io/jackson-core/javadoc/2.1/)
-* [2.0](http://FasterXML.github.io/jackson-core/javadoc/2.0/)
-
-### 1.x
-
-(note: Jackson 1.x did NOT separate javadocs by component, so this includes ALL parts, streaming parser, mapper/databind, extensions)
-
-* [1.9](http://FasterXML.github.io/jackson-core/javadoc/1.9/)
+* 2.x Javadoc for [jackson-core](https://www.javadoc.io/doc/com.fasterxml.jackson.core/jackson-core/latest)
+* v1.x Javadoc for [jackson-core](https://www.javadoc.io/doc/org.codehaus.jackson/jackson-core-asl/1.9.13) (previous name for this component)
 
 ### Related
 
