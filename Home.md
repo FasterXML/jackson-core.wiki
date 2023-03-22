@@ -46,7 +46,7 @@ Note: this list is often out-of-date with respect to actual latest release from 
 For more up-to-date information, check out Maven Central or [Mvn Repository](http://mvnrepository.com/).
 
 * 2.14 (open)
-    * [2.13.0](https://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.14.0/jackson-core-2.14.0.jar) (November 202)
+    * [2.14.0](https://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.14.0/jackson-core-2.14.0.jar) (November 2022)
 * 2.13 (open)
     * [2.13.4](https://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.13.4/jackson-core-2.13.4.jar) (September 2022)
 * 2.12 (closed)
