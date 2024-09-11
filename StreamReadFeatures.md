@@ -56,12 +56,13 @@ Settings can be divided in couple of loose categories, as follows.
 
 ## Misc Other
 
-* **INCLUDE_SOURCE_IN_LOCATION** (default: `true`)
+* **INCLUDE_SOURCE_IN_LOCATION** (default: `false` since 2.16)
     * Feature that determines whether `JsonLocation` instances should be constructed with reference to source or not.
         * If source reference is included, its type and contents are included when `toString()` method is called (most notably when printing out parse  exception with that location information)
-        * If feature is disabled, no source reference is passed and source is only indicated as "UNKNOWN".
+        * If feature is disabled, no source reference is passed and source is only indicated as "REDACTED" (since 2.16; "UNKNOWN" before 2.16).
         * Most common reason for disabling this feature is to avoid leaking information about internal information; this may be done for security reasons.
     * Maps to `JsonParser.Feature.INCLUDE_SOURCE_IN_LOCATION`
+    * NOTE: default was `true` up until 2.15; changed in 2.16
 * **USE_FAST_DOUBLE_PARSER** (default: `false`) (added in 2.14)
     * Feature that determines whether we use the built-in `Double#parseDouble(String)` code to parse doubles or if we use faster algorithm instead.
     * Feature is disabled by default for backwards-compatibility reasons (at least in Jackson 2.14)
