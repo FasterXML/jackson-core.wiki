@@ -3,6 +3,11 @@
 Jackson Streaming API has a set of on/off features that change aspects that have effect on both reading and writing JSON. Settings are set on `JsonFactory`, and generally can NOT be dynamically changed after first `JsonParser` or `JsonGenerator` has been created.
 
 ```java
+// Jackson 2.10+
+JsonFactory f = JsonFactory.builder()
+    .disable(JsonFactory.Feature.CANONICALIZE_FIELD_NAMES)
+    .build();
+// Older Jackson 2.x versions (still supported for 2.10+ too, not by 3.x)
 JsonFactory f = new JsonFactory();
 f.disable(JsonFactory.Feature.CANONICALIZE_FIELD_NAMES);
 ```
