@@ -21,12 +21,19 @@ These features determine if and how canonicalization of JSON Object property nam
     * NOTE: hashing in use is NOT the same as what `java.lang.String` used with JDK 7 and before, and is therefore NOT vulnerable to the same attack (i.e. need attack specifically tailored to attack Jackson's hashing scheme)
     * In unlikely event that the exception is triggered for valid data, it may make sense to either disable this feature, or to disable canonicalization. However, Jackson authors would also like to be notified for such usage as it may point to an issue with hashing scheme -- so please file an issue if you encounter this problem.
     * Only relevant if canonicalization is enabled
+
+## Other features
+
 * **USE_THREAD_LOCAL_FOR_BUFFER_RECYCLING** (default: true) (added in 2.6)
     * Since allocation of `char[]` and `byte[]` buffers for content reading/writing has significant impact, especially when handling relatively small documents, by default `JsonFactory` uses a `ThreadLocal` with `SoftReference` to refer to `BufferRecycler`: this allows reuse of underlying buffers across multiple read/write operations.
     * During most usage on J2SE/J2EE platforms, this recycling is highly efficient and can speed up processing significantly for smaller documents
     * On some platforms, however -- notably, Android -- handling of `SoftReference`s is sub-optimal (or even broken), leading to recycling not helping and potentially just adding some amount of overhead. On Android, you may consider disabling this feature and see if you get measurable performance improvement (not necessarily likely, but possible)
     * There may be other cases where use of `ThreadLocal` leads to unintended `Class` retention; this may also be avoid by disabling the feature.
     * Regardless: only disable this feature if you (a) know what you are doing and (b) get measurable improvement regarding problem you are trying solve -- do not simply disable it assuming it will help
+* **CHARSET_DETECTION** (default: true) (added in 2.15)
+    * Feature to control charset detection for byte-based inputs ({@code byte[]}, {@link InputStream}...)
+    * When this feature is enabled , the factory will allow UTF-16 and UTF-32 inputs and try to detect them, as specified by RFC 4627.
+    * When this feature is disabled the factory will assume UTF-8, as specified by RFC 8259.
 
 ## Related
 
