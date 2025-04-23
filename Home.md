@@ -26,6 +26,11 @@ to separate JSON-specific features from general "format-agnostic" features.
         * [JsonReadFeature](JsonReadFeatures) (2.10+)
         * [JsonWriteFeature](JsonWriteFeatures) (2.10+)
 
+In addition, new "Processing Limits" have been added since 2.15:
+
+* [StreamReadConstraints](StreamReadConstraints)
+* [StreamWriteConstraints](StreamWriteConstraints)
+
 ## Javadocs
 
 * v2.x Javadoc for [jackson-core](https://www.javadoc.io/doc/com.fasterxml.jackson.core/jackson-core/latest)
