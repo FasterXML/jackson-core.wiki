@@ -37,17 +37,23 @@ Settings can be divided in couple of loose categories, as follows.
 
 ### Low-level I/O handling features
 
-* **AUTO_CLOSE_TARGET** (default: true)
-    * Feature that determines whether underlying target (`OutputStream`, `Writer`) should be automatically closed even if target is not "owned" by generator (owning means that target was constructed by Jackson, not caller, and Jackson is responsible for closing it), but `close()` is called on generator
-    * Maps to ```JsonGenerator.Feature.AUTO_CLOSE_TARGET```
 * **AUTO_CLOSE_CONTENT** (default: true)
     * Feature that determines what happens when generator is closed, but underlying token stream does not yet contain all closing tokens needed to construct balanced structure (for example: JSON content is missing closing ']' and/or '}' markers for Arrays and Objects).
     * If enabled, missing closing tokens are automatically written; if disabled, no additional work is done. No exception is thrown in either case.
     * Disabling this feature may be occasionally useful when writing "unbalanced" snippets of JSON.
     * Maps to ```JsonGenerator.Feature.AUTO_CLOSE_JSON_CONTENT```
+* **AUTO_CLOSE_TARGET** (default: true)
+    * Feature that determines whether underlying target (`OutputStream`, `Writer`) should be automatically closed even if target is not "owned" by generator (owning means that target was constructed by Jackson, not caller, and Jackson is responsible for closing it), but `close()` is called on generator
+    * Maps to ```JsonGenerator.Feature.AUTO_CLOSE_TARGET```
 * **FLUSH_PASSED_TO_STREAM** (default: true)
     * Feature that determines whether call to `JsonGenerator.flush()` will also call `flush()` on underlying target; if disabled, `flush()` will only write unflushed content; if enabled, will also call `flush()` on it.
     * Maps to ```JsonGenerator.Feature.FLUSH_PASSED_TO_STREAM```
+
+### Datatype co(nv)ersions
+
+* ***WRITE_BIGDECIMAL_AS_PLAIN*** (default: `false`)
+    * Feature that determines whether `java.math.BigDecimal``` entries are serialized using ```java.math.BigDecimal.toPlainString()``` to prevent values to be written using scientific notation.
+    * Maps to ```JsonGenerator.Feature.WRITE_BIGDECIMAL_AS_PLAIN```
 
 ### Format validation/schema features
 
@@ -57,12 +63,6 @@ Settings can be divided in couple of loose categories, as follows.
 * **STRICT_DUPLICATE_DETECTION** (default: false)
     * If enabled (and functionality supported by data format module), will keep track of field names within scope of an Object, and throw an exception if uniqueness is violated.
     * Maps to ```JsonGenerator.Feature.IGNORE_UNKNOWN```
-
-### Datatype co(nv)ersions
-
-* ***WRITE_BIGDECIMAL_AS_PLAIN*** (default: `false`)
-    * Feature that determines whether `java.math.BigDecimal``` entries are serialized using ```java.math.BigDecimal.toPlainString()``` to prevent values to be written using scientific notation.
-    * Maps to ```JsonGenerator.Feature.WRITE_BIGDECIMAL_AS_PLAIN```
 
 ### Misc other features
 
