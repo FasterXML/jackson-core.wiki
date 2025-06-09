@@ -69,3 +69,6 @@ Settings can be divided in couple of loose categories, as follows.
 * **USE_FAST_BIG_NUMBER_PARSER** (default: `false`) (added in 2.15)
     * Feature that determines whether to use the built-in Java code (JDK functionality) for parsing `BigDecimal`s and `BigInteger`s or to use optimized `FastDoubleParser` (for `BigDecimal`) or `BigIntegerParser` (for `BigInteger`) instead.
     * Feature is disabled by default for backwards-compatibility reasons (in Jackson 2.x)
+* **CLEAR_CURRENT_TOKEN_ON_CLOSE** (default: `true`) (added in 2.20)
+    * Feature that determines whether parser will clear "current token" (accessible via `JsonParser.currentToken()`) when it is closed with `JsonParser.close()`), or not (left at whatever parser was pointing to).
+    * Feature is enabled by default so that `JsonParser.currentToken()` will return `null` after call to `JsonParser.close()`.
