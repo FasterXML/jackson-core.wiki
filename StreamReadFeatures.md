@@ -65,6 +65,7 @@ Settings can be divided in couple of loose categories, as follows.
     * NOTE: default was `true` up until 2.15; changed in 2.16
 * **USE_FAST_DOUBLE_PARSER** (default: `false`) (added in 2.14)
     * Feature that determines whether we use the built-in `Double#parseDouble(String)` code to parse doubles or if we use faster algorithm instead.
-    * Feature is disabled by default for backwards-compatibility reasons (at least in Jackson 2.14)
-
-
+    * Feature is disabled by default for backwards-compatibility reasons (in Jackson 2.x)
+* **USE_FAST_BIG_NUMBER_PARSER** (default: `false`) (added in 2.15)
+    * Feature that determines whether to use the built-in Java code (JDK functionality) for parsing `BigDecimal`s and `BigInteger`s or to use optimized `FastDoubleParser` (for `BigDecimal`) or `BigIntegerParser` (for `BigInteger`) instead.
+    * Feature is disabled by default for backwards-compatibility reasons (in Jackson 2.x)
