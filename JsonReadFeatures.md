@@ -23,7 +23,7 @@ ObjectReader r = mapper.readerFor(MyType.class).with(JsonReadFeature.ALLOW_JAVA_
 
 Settings can be divided in couple of loose categories, as follows.
 
-## Support for non-standard JSON content (deviations from JSON specification)
+## Support for non-standard JSON content, comments
 
 * **ALLOW_JAVA_COMMENTS** (default: false) (for textual formats with concept of comments)
     * Enabling the feature allows recognition and handling of "C comments" (/* ... */) and "C++ comments" (// ....)
@@ -31,6 +31,9 @@ Settings can be divided in couple of loose categories, as follows.
 * **ALLOW_YAML_COMMENTS** (default: false)
     * For JSON: enabling the feature allows recognition and handling of "hash comments" (# .... )
     * Maps to ```JsonParser.Feature.ALLOW_YAML_COMMENTS```
+
+## Support for non-standard JSON content, quoting/escaping
+
 * **ALLOW_SINGLE_QUOTES** (default: false)
     * Feature that determines whether parser will allow use of single quotes (apostrophe, character "'") for quoting JSON Strings (names and String values). If so, this is in addition to other acceptable markers.
     * Maps to ```JsonParser.Feature.ALLOW_SINGLE_QUOTES```
@@ -41,9 +44,14 @@ Settings can be divided in couple of loose categories, as follows.
     * Feature that determines whether parser will allow JSON Strings to contain unescaped control characters (ASCII characters with value less than 32, including tab and line feed characters) or not.
         * If feature is set ```false```, an exception is thrown if such a character is encountered.
     * Maps to ```JsonParser.Feature.ALLOW_UNQUOTED_CONTROL_CHARS``` (Note the naming difference!)
+* **ALLOW_RS_CONTROL_CHAR** (default: false) (added in `2.19`)
+     * Feature that determines whether parser will allow `Record Separator` (RS) control character (`0x1E`) as part of ignorable whitespace in JSON input, similar to the TAB character (`\t`)
 * **ALLOW_BACKSLASH_ESCAPING_ANY_CHARACTER** (default: false)
     * Feature that can be enabled to accept quoting of all character using backslash quoting mechanism: if not enabled, only characters that are explicitly listed by JSON specification can be escaped (see JSON spec for small list of these characters)
     * Maps to ```JsonParser.Feature.ALLOW_BACKSLASH_ESCAPING_ANY_CHARACTER```
+
+## Support for non-standard JSON content, numbers
+
 * **ALLOW_LEADING_ZEROS_FOR_NUMBERS** (default: false)
     * Feature that determines whether parser will allow JSON integral numbers to start with additional (ignorable) zeroes (like: 000001).
     * If enabled, no exception is thrown, and extra zeroes are silently ignored (and not included in textual representation exposed via ```JsonParser.getText()```.
@@ -64,6 +72,9 @@ Settings can be divided in couple of loose categories, as follows.
         * "-INF" (for negative infinity), alias "-Infinity"
         * "NaN" (for other not-a-numbers, like result of division by zero)
     * Maps to ```JsonParser.Feature.ALLOW_NON_NUMERIC_NUMBERS```
+
+## Support for non-standard JSON content, array/value separators
+
 * **ALLOW_MISSING_VALUES** (default: false)
     * Allow translation of "missing" values (white-space between two commas, in JSON Array context) into `null` values, instead of an exception
     * Maps to ```JsonParser.Feature.ALLOW_MISSING_VALUES```
