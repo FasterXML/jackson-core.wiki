@@ -38,8 +38,13 @@ Settings can be divided in couple of loose categories, as follows.
 
 * **COMBINE_UNICODE_SURROGATES_IN_UTF8** (default: false) (added in 2.18)
     * Feature that specifies how characters outside "Basic Multilingual Plane" (BMP) -- ones encoded as 4-byte UTF-8 sequences but represented in JVM memory as 2 16-bit "surrogate" `char`s -- should be encoded as UTF-8 by `JsonGenerator`
-    * If enabled, surrogate pairs are combined and flushed as a single, 4-byte UTF-8 character.
-    * If disabled, each `char` of surrogate pair is written as 2 separate characters: that is, as 2 separate 3-byte UTF-8 characters with values in Surrogate character ranges(`0xD800` - `0xDBFF` and `0xDC00` - `0xDFFF`)
+        * If enabled, surrogate pairs are combined and flushed as a single, 4-byte UTF-8 character.
+        * If disabled, each `char` of surrogate pair is written as 2 separate characters: that is, as 2 separate 3-byte UTF-8 characters with values in Surrogate character ranges(`0xD800` - `0xDBFF` and `0xDC00` - `0xDFFF`)
+* **ESCAPE_FORWARD_SLASHES** (default: false (2.x), true (3.x)) (added in 2.17)
+    * Feature that specifies whether `JsonGenerator` should escape forward slashes ("/") by default (without other encoding configuration)
+         * If enabled, forward slashes are escaped (as '\/')
+         * If disabled, forward slashes are written as-is (as `/`)
+    * Feature is disabled by default in Jackson 2.x, but enabled by default in Jackson 3.0.
 * **ESCAPE_NON_ASCII** (default: false)
     * Feature that specifies that all characters beyond 7-bit ASCII range (i.e. code points of 128 and above) need to be output using backslash-escape.
     * Maps to ```JsonGenerator.Feature.ESCAPE_NON_ASCII```
