@@ -13,7 +13,7 @@ If nothing is explicitly specified, default constraints are used.
 Constraints can be configured in different ways:
 
 ```java
-// Option 1: use builder directly when constructing JsonFactory
+// Option 1: (preferred) use builder directly when constructing JsonFactory
 JsonFactory f = JsonFactory.builder()
     .streamWriteConstraints(
         StreamWriteConstraints.builder()
@@ -22,7 +22,7 @@ JsonFactory f = JsonFactory.builder()
     )
     .build();
 
-// Option 2: override defaults globally (to use with attenction)
+// Option 2: (discouraged) override defaults globally (to use with caution!)
 StreamWriteConstraints.overrideDefaultStreamWriteConstraints(
     StreamWriteConstraints.builder()
         .maxNestingDepth(200)
