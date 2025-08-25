@@ -45,31 +45,19 @@ In addition, new "Processing Limits" have been added since 2.15:
 
 ### Links to recent versions
 
-Note: designation in parenthesis indicates whether new patch releases may be issued for branch -- typically we try to keep 2 open branches.
-
-Note: this list is often out-of-date with respect to actual latest release from each branch.
-For more up-to-date information, check out Maven Central or [Mvn Repository](http://mvnrepository.com/).
-
-* 2.14 (closed)
-    * [2.14.0](https://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.14.0/jackson-core-2.14.0.jar) (November 2022)
-* 2.13 (closed)
-    * [2.13.4](https://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.13.4/jackson-core-2.13.4.jar) (September 2022)
-* 2.12 (closed)
-    * [2.12.7](https://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.12.7/jackson-core-2.12.7.jar) (May 2022)
-* 2.11 (closed)
-    * [2.11.4](https://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.11.4/jackson-core-2.11.4.jar) (December 2020)
-* 2.10 (closed)
-    * [2.10.5](https://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.10.5/jackson-core-2.10.5.jar) (July 2020)
-* ... for older versions, have a look at https://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/
+Links removed on 2025-08-25 since list was not updated in years
 
 ### Snapshots
 
 Snapshots can be found from Sonatype Maven Snapshot repository:
+(new as of 2025/08)
 
 ```xml
-<snapshotRepository>
-  <id>sonatype-nexus-snapshots</id>
-  <name>Sonatype Nexus Snapshots</name>
-  <url>https://oss.sonatype.org/content/repositories/snapshots</url>
-</snapshotRepository>
+    <repository>
+      <id>central-snapshots</id>
+      <name>Sonatype Central Portal (snapshots)</name>
+      <url>https://central.sonatype.com/repository/maven-snapshots</url>
+      <releases><enabled>false</enabled></releases>
+      <snapshots><enabled>true</enabled></snapshots>
+    </repository>
 ```
