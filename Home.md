@@ -39,7 +39,7 @@ In addition, new "Processing Limits" have been added since 2.15:
 ### Related
 
 * [Jackson-docs](https://github.com/FasterXML/jackson-docs) is the Jackson 2.x documentation hub
-* [Jackson Github portal](../jackson) contains links to all official Jackson components
+* [Jackson Github portal](../../jackson) contains links to all official Jackson components
 
 ## Download
 
