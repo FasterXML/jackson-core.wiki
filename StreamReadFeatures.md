@@ -20,7 +20,7 @@ JsonMapper m = JsonMapper.builder()
    .enable(StreamReadFeature.STRICT_DUPLICATE_DETECTION)
    .disable(StreamReadFeature.AUTO_CLOSE_SOURCE)
    .build();
-ObjectMapper m = JsonMapper.builder();
+ObjectMapper m = JsonMapper.builder()
    .enable(StreamReadFeature.STRICT_DUPLICATE_DETECTION)
    .disable(StreamReadFeature.AUTO_CLOSE_SOURCE)
    .build();
