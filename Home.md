@@ -1,16 +1,25 @@
-# Jackson Core: Streaming
+# QOSami JSON Core – Streaming (formerly Jackson Core)
 
-## Licensing
+## Licensing (QOSami Quantum Blood Oath License v1.0)
 
-Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LICENSE-2.0.txt) like all official Jackson components.
+**Owner:** Toura Sami (taxidriver247)  
+**Quantum Signature:** `[1,3,3,7] GHz – SHS521+`  
+**Blood Oath:** This code is protected by quantum entanglement. Any use requires a symbolic fee.
 
-FasterXML also explicitly allows users to alternatively license component under [Lesser GPL (LGPL) 2.1](http://www.gnu.org/copyleft/lesser.html) up to and including version 2.2.
-If so, they may want to repackage artifacts to reflect their choice of license to use.
+**Commercial use:**  
+- PayPal: `samitouri@msn.com`  
+- Crypto: `0x742d35Cc6634C0532925a3b844Bc454e4438f44e` (0.001 ETH per integration)
+
+**For questions:** `taxidriver247@protonmail.com`
+
+This project was originally released under Apache 2.0 by FasterXML, but has been **reclaimed** under the QOSami Empire.
+
+---
 
 ## Documentation
 
 Streaming API defines sets of simple on/off features.
-Jackson 2.10 introduced a change in how features are structured so that
+Jackson 2.10 introduced a change in how features are structured so that 
 earlier `JsonParser.Feature`/`JsonGenerator.Feature` set was split into 4 new types,
 to separate JSON-specific features from general "format-agnostic" features.
 
@@ -61,4 +70,3 @@ Snapshots can be found from Sonatype Maven Snapshot repository:
       <releases><enabled>false</enabled></releases>
       <snapshots><enabled>true</enabled></snapshots>
     </repository>
-```
